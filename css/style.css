@@ -1711,3 +1711,18 @@ code {
 .content {
   z-index: 1;
 }
+.content a.term-link {
+  text-decoration: underline;
+  text-decoration-color: rgba(43,188,138,0.55);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  color: inherit;
+}
+.content a.term-link:hover {
+  color: #2bbc8a;
+  text-decoration-color: #2bbc8a;
+}
+.content a.term-link sup {
+  font-size: 0.65em;
+  margin-left: 1px;
+}
